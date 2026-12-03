@@ -360,6 +360,9 @@ view: offline_pricing_darkstore {
     sql: case when  ${TABLE}.number  like 'JHZ%' then concat('J',substring( ${TABLE}.number,4))
               when  ${TABLE}.number  like 'CHZ%' then concat('C',substring( ${TABLE}.number,4))
               when  ${TABLE}.number  like 'MSL%' then concat('M',substring( ${TABLE}.number,4))
+              when  ${TABLE}.number  like 'HNG%' then concat('H',substring( ${TABLE}.number,4))
+    when  ${TABLE}.number  like 'DOO%' then concat('D',substring( ${TABLE}.number,4))
+
               else  ${TABLE}.number
    end ;;
   }

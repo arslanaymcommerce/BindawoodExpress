@@ -235,7 +235,12 @@ view: offline_pricing_cancel_darkstore {
   dimension: number{
     type: string
     sql: case when  ${TABLE}.number  like 'JHZ%' then concat('J',substring( ${TABLE}.number,4))
-              when  ${TABLE}.number  like 'CHZ%' then concat('C',substring( ${TABLE}.number,4)) else  ${TABLE}.number
+              when  ${TABLE}.number  like 'CHZ%' then concat('C',substring( ${TABLE}.number,4))
+
+              when  ${TABLE}.number  like 'HNG%' then concat('H',substring( ${TABLE}.number,4))
+    when  ${TABLE}.number  like 'DOO%' then concat('D',substring( ${TABLE}.number,4))
+
+              else  ${TABLE}.number
    end ;;
   }
 
